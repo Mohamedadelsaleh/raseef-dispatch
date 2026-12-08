@@ -1,0 +1,11 @@
+# Environment
+.env
+.env.*
+!.env.example
+# Node
+node_modules/
+.next/
+# Python
+__pycache__/
+*.pyc
+.venv/
