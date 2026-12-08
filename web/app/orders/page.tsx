@@ -79,7 +79,7 @@ export default async function OrdersPage({
         ))}
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
         <Reveal className="panel overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[700px] border-collapse">

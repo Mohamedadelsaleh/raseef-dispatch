@@ -52,7 +52,7 @@ export default async function InsightsPage() {
         ))}
       </section>
 
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <Reveal className="panel">
           <div className="border-b border-line px-4 py-2.5">
             <span className="label">service day performance</span>

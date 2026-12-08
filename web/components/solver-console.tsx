@@ -126,7 +126,7 @@ export function SolverConsole({
   }
 
   return (
-    <div className="grid gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
       <section className="panel flex flex-col">
         <div className="flex items-center justify-between border-b border-line px-4 py-2.5">
           <span className="label">inputs</span>

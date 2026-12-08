@@ -81,7 +81,7 @@ export default async function DispatchPage({
         <Kpi label="tray" value={board.kpis.unassigned} tone={board.kpis.unassigned > 4 ? 'accent' : 'ink'} hint="unassigned orders" />
       </section>
 
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
+      <div className="grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)]">
         <div className="flex flex-col gap-6">
           <Reveal className="panel">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-2.5">
