@@ -37,14 +37,14 @@ export function TopRail() {
           <span className="text-[17px] font-bold uppercase tracking-tightish">Raseef</span>
           <span className="label hidden sm:inline">last-mile ops · cairo</span>
         </Link>
-        <nav className="order-3 flex w-full items-center gap-4 overflow-x-auto border-t border-line pt-2 md:order-2 md:w-auto md:border-t-0 md:pt-0">
+        <nav className="order-3 flex w-full items-center justify-between gap-2 border-t border-line pt-2 sm:justify-start sm:gap-4 md:order-2 md:w-auto md:border-t-0 md:pt-0">
           {NAV.map((item) => {
             const active = item.href === '/' ? pathname === '/' : pathname.startsWith(item.href)
             return (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`whitespace-nowrap border-b-2 pb-1 font-mono text-[11px] uppercase tracking-label transition-colors ${
+                className={`whitespace-nowrap border-b-2 pb-1 font-mono text-[9px] uppercase tracking-[0.06em] transition-colors sm:text-[11px] sm:tracking-label ${
                   active
                     ? 'border-accent text-ink'
                     : 'border-transparent text-muted hover:border-line hover:text-ink'
