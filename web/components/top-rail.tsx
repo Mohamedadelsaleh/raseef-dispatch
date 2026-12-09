@@ -1,6 +1,6 @@
 'use client'
 
-import Link from 'next/link'
+import Link, { useLinkStatus } from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 
@@ -11,6 +11,18 @@ const NAV = [
   { href: '/plan', label: 'Planner' },
   { href: '/insights', label: 'Insights' },
 ]
+
+function Pending() {
+  const { pending } = useLinkStatus()
+  return (
+    <span
+      aria-hidden="true"
+      className={`ml-1.5 inline-block h-2.5 w-2.5 animate-spin rounded-full border border-line border-t-accent align-middle transition-opacity ${
+        pending ? 'opacity-100' : 'opacity-0'
+      }`}
+    />
+  )
+}
 
 export function TopRail() {
   const pathname = usePathname()
@@ -51,6 +63,7 @@ export function TopRail() {
                 }`}
               >
                 {item.label}
+                <Pending />
               </Link>
             )
           })}
