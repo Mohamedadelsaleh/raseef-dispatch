@@ -1,4 +1,4 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import { Archivo, IBM_Plex_Mono } from 'next/font/google'
 import './globals.css'
 import { TopRail } from '@/components/top-rail'
@@ -12,10 +12,19 @@ const plexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
+  icons: {
+    icon: [
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+      { url: '/icon', type: 'image/png', sizes: '32x32' },
+    ],
+    apple: [{ url: '/apple-icon', type: 'image/png', sizes: '180x180' }],
+  },
   title: 'Raseef — last-mile dispatch',
   description:
     'Dispatch console for independent courier fleets: orders in, routes out, driven by a Python route solver.',
 }
+
+export const viewport: Viewport = { themeColor: '#F2EFE8' }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
