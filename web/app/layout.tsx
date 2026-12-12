@@ -12,6 +12,20 @@ const plexMono = IBM_Plex_Mono({
 })
 
 export const metadata: Metadata = {
+  openGraph: {
+    images: [
+      {
+        url: "https://raseef-dispatch.vercel.app/og.png",
+        width: 1200,
+        height: 630,
+        alt: "Raseef last-mile dispatch board: routes out, on-time rate and the plan view",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["https://raseef-dispatch.vercel.app/og.png"],
+  },
   icons: {
     icon: [
       { url: '/favicon.svg', type: 'image/svg+xml' },
